@@ -1,8 +1,8 @@
-# 🧭 Page principale du projet
+# Page principale du projet
 
 ---
 
-## 📋 Infos
+## Infos
 
 ### Membres du groupe
 - *Étudiant 1 — Nom à compléter*  
@@ -15,7 +15,7 @@
 
 ---
 
-## ✅ Validations individuelles
+## Validations individuelles
 
 - *[Validation Étudiant 1 – Nom](./Validation_Etudiant1.md)*
 - *[Validation Étudiant 2 – Nom](./Validation_Etudiant2.md)*
@@ -24,19 +24,10 @@
 
 ---
 
-## 🚀 Projet
+## Projet
 
-- *[📄 Cahier des charges](./Cahier_des_charges.md)*
-
----
-
-## 📑 Structure du projet
-
-### *1. Rédiger un cahier des charges fonctionnel*
+### *1. [Rédiger un cahier des charges fonctionnel](./Cahier_des_charges.md)*
 *Rédaction du cahier des charges : exprime un besoin client de manière claire et précise.*
-
-#### *1.1 Fournir le texte de la conversation réalisée avec le chatbot !*
-*Intégrer la conversation utilisée pour élaborer le cahier des charges.*
 
 ##### *Contenu attendu :*
 1. *Contexte et définition du problème*  
@@ -49,6 +40,10 @@
 8. *Critères de validation / acceptation*  
 9. *Ressources et responsabilités*  
 10. *Annexes*
+
+#### *1.1 Fournir le texte de la conversation réalisée avec le chatbot !*
+*Intégrer la conversation utilisée pour élaborer le cahier des charges.*  
+→ *[Échange avec le bot](./Echange_Bot.md)*
 
 ---
 
@@ -115,4 +110,4 @@
 
 ---
 
-*✏️ Dernière mise à jour : [date]*
+*Dernière mise à jour : [date]*
