@@ -99,6 +99,7 @@
 - *Automatisation d’étapes DevOps (CI/CD)*  
 - *Pipeline avec GitHub Actions*  
 - *Script automatisant des tâches système*
+- *...*
 
 ---
 
