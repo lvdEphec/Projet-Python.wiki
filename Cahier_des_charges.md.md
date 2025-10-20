@@ -34,9 +34,3 @@ Exemples : rapidité, clarté, exactitude des résultats, conformité aux besoin
 
 ## 10. Annexes
 *Ajouter ici les maquettes, diagrammes, schémas, ou tout document complémentaire utile.*
-
----
-
-💡 **Rappel pédagogique – MVP**
-> Commencer par un **Minimum Viable Product (MVP)** :  
-> la version la plus simple du projet qui permet de tester l’idée et d’obtenir un premier retour utilisateur.
