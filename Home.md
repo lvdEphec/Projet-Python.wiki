@@ -1,5 +1,7 @@
 # Page principale du projet
 
+* Pour chacun des points, expliquer ce que vous avez réalisé.*
+
 ---
 
 ## Infos
