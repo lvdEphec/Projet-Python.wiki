@@ -1,6 +1,6 @@
 # Page principale du projet
 
-*Pour chacun des points, expliquer ce que vous avez réalisé.*
+*Pour chacun des points, expliquer ce que vous avez réalisé et compléter de manière adéquate.*
 
 ---
 
