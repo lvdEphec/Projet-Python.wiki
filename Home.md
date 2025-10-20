@@ -26,22 +26,14 @@
 
 ## Projet
 
-### *1. [Rédiger un cahier des charges fonctionnel](./Cahier_des_charges.md)*
-*Rédaction du cahier des charges : exprime un besoin client de manière claire et précise.*
+### 1. Rédiger un cahier des charges fonctionnel
 
-##### *Contenu attendu :*
-1. *Contexte et définition du problème*  
-2. *Objectifs du projet*  
-3. *Périmètre et limites*  
-4. *Fonctionnalités attendues*  
-5. *Contraintes techniques et autres*  
-6. *Données, stockage et intégration*  
-7. *Livrables et échéances*  
-8. *Critères de validation / acceptation*  
-9. *Ressources et responsabilités*  
-10. *Annexes*
+#### 1.1 Cahier des Charges
+*Exprime un besoin client de manière claire et précise.*
 
-#### *1.1 Fournir le texte de la conversation réalisée avec le chatbot !*
+[Lien vers le cahier des charges](./Cahier_des_charges.md)
+
+#### Fournir le texte de la conversation réalisée avec le chatbot !
 *Intégrer la conversation utilisée pour élaborer le cahier des charges.*  
 → *[Échange avec le bot](./Echange_Bot.md)*
 
