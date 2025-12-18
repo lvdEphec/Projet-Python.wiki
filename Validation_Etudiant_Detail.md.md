@@ -14,6 +14,11 @@
 *Les avez-vous relues, complétées et corrigées ?*  
 *(Contenu et qualité suffisants.)*
 
+[!CAUTION] Vous devez décrire juste assez pour qu'on comprenne quelle est votre participation au cahier des charges. 
+Qu'avez-vous écrit ? Qu'avez-vous corrigé ?
+
+[!TIP] Lien à fournir : Si vous avez rédigé certains passages non utilisés, les donner en lien ici.
+
 ---
 
 ## Concevoir et modéliser une solution sur base d’un cahier des charges
