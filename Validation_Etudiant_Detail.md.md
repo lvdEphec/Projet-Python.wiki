@@ -111,11 +111,10 @@ Markdown
 *→ Ajouter le lien GitHub correspondant.*
 
 > [!CAUTION]
-> **Précision pour les spécifications et tests (2 fonctions) :**
-> Pour deux fonctions choisies, il faut impérativement :
-> 1. **Donner les PRE et POST conditions** de la fonction (via un lien vers le *docstring* dans le code ou directement rédigées ici dans le Wiki).
-> 2. **Fournir le tableau des jeux de tests** imaginés : détaillez quels *inputs* (entrées) sont utilisés pour quels *outputs* (sorties) ou situations attendues.
-> 3. **Donner le lien vers l'implémentation** des tests unitaires correspondants (réalisés avec `pytest` ou `unittest`).
+> **Pour deux fonctions, il faut :**
+> * Fournir les **PRE** et **POST** conditions de la fonction (lien vers la docstring dans le code, ou directement dans le wiki).
+> * Fournir le **tableau de jeux de tests** imaginés (quels inputs, quels outputs/situations).
+> * Fournir le lien vers l'**implémentation des tests unitaires** (en `pytest` ou `unittest`) correspondants.
 
 ---
 
