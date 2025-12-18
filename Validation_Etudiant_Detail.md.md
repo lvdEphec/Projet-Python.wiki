@@ -14,7 +14,7 @@
 *Les avez-vous relues, complétées et corrigées ?*  
 *(Contenu et qualité suffisants.)*
 
-> [!TIP]
+> [!CAUTION]
 >  Vous devez décrire juste assez pour qu'on comprenne quelle est votre participation au cahier des charges. 
 
 ```diff
