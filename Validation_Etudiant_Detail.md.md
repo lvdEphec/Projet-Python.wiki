@@ -42,10 +42,7 @@
 *→ Ajouter le lien GitHub correspondant.*
 
 > [!CAUTION]
-> **Précision pour la pertinence d'une classe :**
-> Pour qu'une classe soit considérée comme pertinente, il faut voir :
-> * Sa description avec son constructeur.
-> * Une instanciation et son utilisation réelle.
+> Il faut donc la description d'une classe avec son constructeur, voir l'instanciation et l'utilisation
 >
 > **Exemple :**
 > Classe `Garage` qui contient les voitures.
@@ -59,13 +56,37 @@
 *@property : utilisation des getters et setters.*  
 *→ Ajouter le lien GitHub correspondant.*
 
+> [!CAUTION]
+> Il faut un getter et un setter, en utilisant @Property !
+
 ### 5. Séance 2 — Containers
 *Structures de données en Python (listes, dictionnaires, ensembles, tuples…).*  
 *→ Ajouter le lien GitHub correspondant.*
 
+> [!CAUTION]
+> **Exemple :**
+> Ici liste_voitures permet de stocker les voiture, d'en jouter, et de les trier pour les afficher 
+> *Lien vers le commit concerné à mettre*
+> Ligne 24
+
 ### 6. Séance 2 — Exception
 *Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.*  
 *→ Ajouter le lien GitHub correspondant.*
+
+Voici la version corrigée, structurée et mise en forme pour votre Wiki GitHub :
+
+Markdown
+
+> [!CAUTION]
+> **Précision pour les Exceptions :**
+> Il faut impérativement :
+> * **Créer** votre propre Exception (très simple !).
+> * La **lancer** (`raise`).
+> * L'**attraper** (`try` / `except`).
+> 
+> Ne pas oublier de décrire son utilité, de mettre le lien vers le **commit** et d'indiquer les **numéros de lignes** adéquats.
+>
+> **À noter :** Il est "facile" de créer et d'utiliser des Exceptions cohérentes à l'i
 
 ### 7. Séance 2 — Avancé
 *Utilisation d’au moins trois fonctionnalités parmi :*  
@@ -74,6 +95,7 @@
 - *fonctions lambda*  
 - *générateurs (hors property)*  
 - *décorateurs*  
+- *enum*
 *→ Ajouter trois liens GitHub correspondant.*
 
 ---
