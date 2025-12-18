@@ -75,10 +75,6 @@
 *Définir votre propre exception, l’utiliser à bon escient, la lancer et l’attraper.*  
 *→ Ajouter le lien GitHub correspondant.*
 
-Voici la version corrigée, structurée et mise en forme pour votre Wiki GitHub :
-
-Markdown
-
 > [!CAUTION]
 > **Précision pour les Exceptions :**
 > Il faut impérativement :
