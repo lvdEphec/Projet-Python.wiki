@@ -14,6 +14,11 @@
 *Les avez-vous relues, complétées et corrigées ?*  
 *(Contenu et qualité suffisants.)*
 
+```diff
+- Votre texte en rouge ici
+
+- Ce texte est en rouge
+
 - Vous devez décrire juste assez pour qu'on comprenne quelle est votre participation au cahier des charges. 
 Qu'avez-vous écrit ? Qu'avez-vous corrigé ?
 
