@@ -86,7 +86,7 @@ Markdown
 > 
 > Ne pas oublier de décrire son utilité, de mettre le lien vers le **commit** et d'indiquer les **numéros de lignes** adéquats.
 >
-> **À noter :** Il est "facile" de créer et d'utiliser des Exceptions cohérentes à l'i
+> **À noter :** Il est "facile" de créer et d'utiliser des Exceptions cohérentes à l'intérieur des **setters**.
 
 ### 7. Séance 2 — Avancé
 *Utilisation d’au moins trois fonctionnalités parmi :*  
@@ -98,6 +98,9 @@ Markdown
 - *enum*
 *→ Ajouter trois liens GitHub correspondant.*
 
+> [!CAUTION]
+> A chaque fois brève explication de l'utilistion et l'intérêt, le lien commit et numéro de ligne.
+
 ---
 
 ## Valider le code produit
@@ -106,6 +109,13 @@ Markdown
 *Deux spécifications bien rédigées.*  
 *Deux tests unitaires pertinents.*  
 *→ Ajouter le lien GitHub correspondant.*
+
+> [!CAUTION]
+> **Précision pour les spécifications et tests (2 fonctions) :**
+> Pour deux fonctions choisies, il faut impérativement :
+> 1. **Donner les PRE et POST conditions** de la fonction (via un lien vers le *docstring* dans le code ou directement rédigées ici dans le Wiki).
+> 2. **Fournir le tableau des jeux de tests** imaginés : détaillez quels *inputs* (entrées) sont utilisés pour quels *outputs* (sorties) ou situations attendues.
+> 3. **Donner le lien vers l'implémentation** des tests unitaires correspondants (réalisés avec `pytest` ou `unittest`).
 
 ---
 
@@ -116,6 +126,9 @@ Markdown
 - *en pratique*  
 - *dans l’organisation*
 
+> [!CAUTION]
+> Après avoir lu ce passage, on sait ce que vous avez fait concrètement sur ce projet ! Ne pas oublier des choses que vous avez faites et dont vous aimeriez qu'on tienne compte.
+
 ### 10. Séance 3 — Git
 *Expliquer votre usage de Git :*  
 - *format de noms de commits*  
@@ -123,7 +136,15 @@ Markdown
 - *utilisation de branches*  
 - *autres éléments pertinents*
 
+> [!CAUTION]
+> Fournir votre nombre de commit, si vous avez utilisez des branches, quel est le format de vos messages de commits, etc...
+
 ---
+
+> [!CAUTION]
+> Ne pas oublier de proposer tout ce qui vous a semblé intéressant, difficile, volumineux.
+> Là aussi, à chaue vfois une très brève description pour comprendre ce que vous avez fait, accompagnés de liens de commits avec num de ligne et/ou d'infos utiles (exemple de fichier généré, schéma, diagramme, etc...)
+
 
 ## Bonus
 
