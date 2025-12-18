@@ -25,7 +25,7 @@
 - *[Validation Étudiant 4 – Nom](./Validation_Etudiant4.md)*
 
 > [!TIP]
-> [Validation Étudiant 4 – Nom](./Validation_Etudiant4.md)*
+> [Validation Étudiant + détail !!!](./Validation_Etudiant_Detail.md)*
 
 ---
 
