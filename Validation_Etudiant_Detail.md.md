@@ -15,14 +15,12 @@
 *(Contenu et qualité suffisants.)*
 
 ```diff
-- Votre texte en rouge ici
-
-- Ce texte est en rouge
-
 - Vous devez décrire juste assez pour qu'on comprenne quelle est votre participation au cahier des charges. 
-Qu'avez-vous écrit ? Qu'avez-vous corrigé ?
+- Qu'avez-vous écrit ? Qu'avez-vous corrigé ?
 
 [!TIP] Lien à fournir : Si vous avez rédigé certains passages non utilisés, les donner en lien ici.
+```
+
 
 ---
 
