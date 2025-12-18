@@ -49,9 +49,10 @@
 >
 > **Exemple :**
 > Classe `Garage` qui contient les voitures.
-> - Lien vers le commit concerné.
+> - *Lien vers le commit concerné à mettre*
 > - Description de la classe : ligne 35.
 > - Instanciation dans la variable `p1` : ligne 57.
+>
 > *(Vous pouvez également fournir le lien du commit et mettre le code correspondant dans le Wiki.)*
 
 ### 4. Séance 2 — @property
