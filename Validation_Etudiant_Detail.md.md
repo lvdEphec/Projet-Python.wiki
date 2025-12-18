@@ -29,7 +29,7 @@
 *(Contenu et qualité suffisants.)*
 
 > [!CAUTION]
-> Quelles classes du diagramme de classes avez vous créées ? corrigées ? L'avez-vous écrit ? Qu'avez-vous relu et corrigé ?
+> Quelles classes du diagramme de classes avez vous créées ? Corrigées ?
 > Mettre le digramme ou fournir un lien
 
 ---
