@@ -68,6 +68,7 @@
 > Ici liste_voitures permet de stocker les voitures, d'en ajouter, et de les trier pour les afficher 
 >
 > *Lien vers le commit concerné à mettre*
+>
 > Ligne 24
 
 ### 6. Séance 2 — Exception
