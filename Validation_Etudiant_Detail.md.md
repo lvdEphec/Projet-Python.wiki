@@ -15,7 +15,7 @@
 *(Contenu et qualité suffisants.)*
 
 > [!CAUTION]
-> Vous devez décrire juste assez pour qu'on comprenne quelle est votre participation au cahier des charges. 
+> Décrire juste assez pour comprendre quelle est votre participation au cahier des charges. 
 > Qu'avez-vous écrit ? Qu'avez-vous relu et corrigé ?
 >
 > Si vous avez rédigé certains passages non utilisés, les fournir en lien ici.
@@ -27,6 +27,10 @@
 ### 2. Séance 1 — Diagramme UML
 *À quelles parties du diagramme de classes avez-vous collaboré ?*  
 *(Contenu et qualité suffisants.)*
+
+> [!CAUTION]
+> Quelles classes du diagramme de classes avez vous créées ? corrigées ? L'avez-vous écrit ? Qu'avez-vous relu et corrigé ?
+> Mettre le digramme ou fournir un lien
 
 ---
 
