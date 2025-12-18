@@ -112,7 +112,7 @@ Markdown
 
 > [!CAUTION]
 > **Pour deux fonctions, il faut :**
-> * Fournir les **PRE** et **POST** conditions de la fonction (lien vers la docstring dans le code, ou directement dans le wiki).
+> * Fournir les **PRE** et **POST** de la fonction (lien vers la docstring dans le code, ou directement dans le wiki).
 > * Fournir le **tableau de jeux de tests** imaginés (quels inputs, quels outputs/situations).
 > * Fournir le lien vers l'**implémentation des tests unitaires** (en `pytest` ou `unittest`) correspondants.
 
