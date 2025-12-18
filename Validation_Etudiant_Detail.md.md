@@ -140,7 +140,8 @@
 
 > [!CAUTION]
 > Ne pas oublier de proposer tout ce qui vous a semblé intéressant, difficile, volumineux.
-> Là aussi, à chaue vfois une très brève description pour comprendre ce que vous avez fait, accompagnés de liens de commits avec num de ligne et/ou d'infos utiles (exemple de fichier généré, schéma, diagramme, etc...)
+>
+> Là aussi, à chaque fois, une très brève description pour comprendre ce que vous avez réalisé, accompagnée de liens de commits + num de ligne et/ou d'infos utiles (exemple de fichier généré, schéma, diagramme, etc...)
 
 
 ## Bonus
