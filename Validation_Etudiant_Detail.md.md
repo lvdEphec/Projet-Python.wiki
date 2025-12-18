@@ -42,7 +42,7 @@
 *→ Ajouter le lien GitHub correspondant.*
 
 > [!CAUTION]
-> Il faut donc la description d'une classe avec son constructeur, voir l'instanciation et l'utilisation
+> Il faut donc la description d'une classe avec son constructeur, une instanciation et l'utilisation
 >
 > **Exemple :**
 > Classe `Garage` qui contient les voitures.
