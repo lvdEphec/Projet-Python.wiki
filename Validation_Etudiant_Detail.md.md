@@ -14,6 +14,9 @@
 *Les avez-vous relues, complétées et corrigées ?*  
 *(Contenu et qualité suffisants.)*
 
+> [!TIP]
+>  Vous devez décrire juste assez pour qu'on comprenne quelle est votre participation au cahier des charges. 
+
 ```diff
 - Vous devez décrire juste assez pour qu'on comprenne quelle est votre participation au cahier des charges. 
 - Qu'avez-vous écrit ? Qu'avez-vous corrigé ?
