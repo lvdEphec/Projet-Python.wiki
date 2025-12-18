@@ -65,7 +65,8 @@
 
 > [!CAUTION]
 > **Exemple :**
-> Ici liste_voitures permet de stocker les voiture, d'en jouter, et de les trier pour les afficher 
+> Ici liste_voitures permet de stocker les voitures, d'en ajouter, et de les trier pour les afficher 
+>
 > *Lien vers le commit concerné à mettre*
 > Ligne 24
 
