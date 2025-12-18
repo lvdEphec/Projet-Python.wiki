@@ -31,7 +31,7 @@
 > [!CAUTION]
 > Quelles classes du diagramme de classes avez vous créées ? Corrigées ?
 >
-> Mettre le digramme ou fournir un lien
+> Mettre le digramme ou fournir un lien.
 
 ---
 
@@ -40,6 +40,19 @@
 ### 3. Séance 1 — Base OO
 *Principes orienté-objet : définir, instancier et utiliser.*  
 *→ Ajouter le lien GitHub correspondant.*
+
+> [!CAUTION]
+> **Précision pour la pertinence d'une classe :**
+> Pour qu'une classe soit considérée comme pertinente, il faut voir :
+> * Sa description avec son constructeur.
+> * Une instanciation et son utilisation réelle.
+>
+> **Exemple :**
+> Classe `Garage` qui contient les voitures.
+> - Lien vers le commit concerné.
+> - Description de la classe : ligne 35.
+> - Instanciation dans la variable `p1` : ligne 57.
+> *(Vous pouvez également fournir le lien du commit et mettre le code correspondant dans le Wiki.)*
 
 ### 4. Séance 2 — @property
 *@property : utilisation des getters et setters.*  
